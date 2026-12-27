@@ -69,7 +69,7 @@ Before a dump starts, single or queued, its size is compared with the free space
 
   * Repository: [https://github.com/ps5-payload-dev/pacbrew-repo](https://github.com/ps5-payload-dev/pacbrew-repo)
 
-* A PS5 able to run payloads (Jailbroken 1.00 - 13.60). From 14.00 on, decrypting the usual way crashes the console. **14.00 - 14.23** have a method of their own (experimental: worked for PS5 and PS4 games on one console with **14.10**, the others are **untested** and may crash): it closes the game after the copy, and says when the PS5 has to be restarted. From 14.40 on files are copied but **executables stay encrypted**.
+* A PS5 able to run payloads (Jailbroken 1.00 - 13.60). From 14.00 on, decrypting the usual way crashes the console. **14.00 - 14.23** have a method of their own (experimental: worked for PS5 and PS4 games on **14.00** and **14.10**, the others are **untested** and may crash): it closes the game after the copy, and says when the PS5 has to be restarted. From 14.40 on files are copied but **executables stay encrypted**.
 
   * The web interface and what came with it - starting titles, the home-screen shortcut, replacing a running copy - have been tested on firmware **5.10** and **12.00**. They go through system services that differ between firmwares, so other versions may behave differently; the dump itself does not depend on them.
 
